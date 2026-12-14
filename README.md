@@ -1,8 +1,8 @@
 # Atharva Shelke · Himalayan Travel Portfolio
 
-**Live site: [atharvashelke.me](https://atharvashelke.me)**
+**Live site: [atharvashelke29.github.io](https://atharvashelke29.github.io)**
 
-[![Travel like a local, not a tourist.](photos/og.jpg)](https://atharvashelke.me)
+[![Travel like a local, not a tourist.](photos/og.jpg)](https://atharvashelke29.github.io)
 
 Travel like a local, not a tourist. I travel solo across the Himalaya: I hitchhike, take lifts from locals, stay in hostels and homestays, and film the people I meet along the way.
 
